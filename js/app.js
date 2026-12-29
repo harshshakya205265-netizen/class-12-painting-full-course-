@@ -237,11 +237,8 @@
   if (qEx) qEx.addEventListener('click', () => navigateTo('exam'));
   const qIm = document.getElementById('quickImBtn');
   if (qIm) qIm.addEventListener('click', () => navigateTo('imagination'));
-  document.getElementById('quick3dBtn').addEventListener('click', () => navigateTo('gallery3d'));
-  document.getElementById('quickPyqBtn').addEventListener('click', () => {
-    pyqChapterFilter = 'all'; pyqMarksFilter = 'all';
-    navigateTo('pyqs');
-  });
+  const q3d = document.getElementById('quick3dBtn'); if (q3d) q3d.addEventListener('click', () => navigateTo('gallery3d'));
+  const qPyq = document.getElementById('quickPyqBtn'); if (qPyq) qPyq.addEventListener('click', () => { pyqChapterFilter = 'all'; pyqMarksFilter = 'all'; navigateTo('pyqs'); });
 
   document.getElementById('printBtn').addEventListener('click', () => {
     document.querySelectorAll('details.qa-item').forEach(d => d.open = true);
@@ -362,7 +359,7 @@
   }
 
   function setActiveNav(viewName, chapterId) {
-    document.querySelectorAll('#mainNav .nav-btn').forEach(b => {
+    document.querySelectorAll('.sidebar .nav-btn[data-view]').forEach(b => {
       b.classList.toggle('active', b.dataset.view === viewName);
     });
     document.querySelectorAll('#chapterNav .nav-btn').forEach(b => {
@@ -373,7 +370,7 @@
     });
   }
 
-  document.querySelectorAll('#mainNav .nav-btn').forEach(btn => {
+  document.querySelectorAll('.sidebar .nav-btn[data-view]').forEach(btn => {
     btn.addEventListener('click', () => navigateTo(btn.dataset.view));
   });
 
@@ -453,15 +450,14 @@
         <h2 class="av-launch-title">Revise the Entire Class 12 Painting Syllabus in One Guided Flow</h2>
         <p class="av-launch-sub">Click one button to revise all 36 CBSE syllabus topics (all 29 artworks + 6 schools + Indian National Flag) at 10-min, 30-min, or 60-min speed with 3D scenes, Hinglish notes, active recall, and auto-repeating mistake lists.</p>
         <div class="av-cta-row">
-          <button class="btn btn-revise-hero" id="heroReviseAllBtn">REVISE ENTIRE PAINTING SYLLABUS &rarr;</button>
+          <button class="btn btn-revise-hero" id="heroReviseAllBtn">REVISE ENTIRE SYLLABUS &rarr;</button>
           <button class="btn btn-exam-hero" id="heroExamTomorrowBtn">EXAM TOMORROW</button>
-          <button class="btn" id="heroBook3dBtn">3D NCERT Book</button>
-          <button class="btn" id="heroHoloBtn">Holographic Museum</button>
-          <button class="btn" id="heroImBtn">3D Imagination Notes</button>
-          <button class="btn" id="hero3dBtn">3D Museum</button>
-          <button class="btn btn-pyq" id="heroPyqBtn">Board-Pattern Qs (${totalPyqs})</button>
-          <button class="btn" id="heroQuizBtn">Quiz Arena</button>
-          <button class="btn" id="heroFlashBtn">3D Flashcards</button>
+        </div>
+        <div class="quick-tiles-grid">
+          <button class="quick-tile-btn" id="heroBook3dBtn"><span>3D NCERT Book</span><span>&rarr;</span></button>
+          <button class="quick-tile-btn" id="heroPyqBtn"><span>Practice Qs (${totalPyqs})</span><span>&rarr;</span></button>
+          <button class="quick-tile-btn" id="heroQuizBtn"><span>Quiz Arena</span><span>&rarr;</span></button>
+          <button class="quick-tile-btn" id="heroImBtn"><span>3D Visual Notes</span><span>&rarr;</span></button>
         </div>
         ${(() => {
           const av = window.ArtVault ? window.ArtVault.getStats() : null;
@@ -500,7 +496,7 @@
           <div class="stat-sub">100% Complete + Flag</div>
         </div>
         <div class="stat-card">
-          <div class="stat-label">Chapter PYQs</div>
+          <div class="stat-label">Practice Qs</div>
           <div class="stat-value">${pyqDoneSet.size} / ${totalPyqs}</div>
           <div class="stat-sub">1M, 2M &amp; 6M Board Qs</div>
         </div>
@@ -517,7 +513,7 @@
       </section>
 
       <div class="section-heading">
-        <span>Explore Chapters (Artworks + Chapter PYQs)</span>
+        <span>Explore Chapters (Artworks + Practice Qs)</span>
         <button class="btn btn-primary" id="dashAllBtn">All 29 Artworks</button>
       </div>
       <section class="chapter-grid">
@@ -531,7 +527,7 @@
               <h3>${escapeHtml(ch.title)}</h3>
               <p>${escapeHtml(ch.desc)}</p>
               <div class="chapter-meta">
-                <span>${ch.count} Artworks • ${pyqLen} PYQs</span>
+                <span>${ch.count} Artworks • ${pyqLen} Practice Qs</span>
                 <span>${chLearned}/${ch.count} Learned</span>
               </div>
             </div>
@@ -543,12 +539,12 @@
     document.getElementById('heroReviseAllBtn').addEventListener('click', () => { if (window.ArtVault) window.ArtVault.jumpToFirstIncomplete(); navigateTo('artvault'); });
     document.getElementById('heroExamTomorrowBtn').addEventListener('click', () => navigateTo('exam'));
     document.getElementById('heroBook3dBtn').addEventListener('click', () => navigateTo('book3d'));
-    document.getElementById('heroHoloBtn').addEventListener('click', () => navigateTo('holo'));
+    const _heroHoloBtn = document.getElementById('heroHoloBtn'); if (_heroHoloBtn) _heroHoloBtn.addEventListener('click', () => navigateTo('holo'));
     document.getElementById('heroImBtn').addEventListener('click', () => navigateTo('imagination'));
-    document.getElementById('hero3dBtn').addEventListener('click', () => navigateTo('gallery3d'));
+    const _hero3dBtn = document.getElementById('hero3dBtn'); if (_hero3dBtn) _hero3dBtn.addEventListener('click', () => navigateTo('gallery3d'));
     document.getElementById('heroPyqBtn').addEventListener('click', () => { pyqChapterFilter = 'all'; pyqMarksFilter = 'all'; navigateTo('pyqs'); });
     document.getElementById('heroQuizBtn').addEventListener('click', () => navigateTo('quiz'));
-    document.getElementById('heroFlashBtn').addEventListener('click', () => navigateTo('flashcards'));
+    const _heroFlashBtn = document.getElementById('heroFlashBtn'); if (_heroFlashBtn) _heroFlashBtn.addEventListener('click', () => navigateTo('flashcards'));
     document.getElementById('dashAllBtn').addEventListener('click', () => navigateTo('all'));
     contentEl.querySelectorAll('[data-open-ch]').forEach(card => {
       card.addEventListener('click', () => navigateTo('chapter', Number(card.dataset.openCh)));
@@ -686,8 +682,8 @@
     contentEl.innerHTML = `
       <div class="hero">
         <span class="brand-badge">CBSE Board Exam Bank • All 8 Chapters + Flag</span>
-        <h2>Chapter-Wise CBSE PYQs (1, 2 &amp; 6 Marks)</h2>
-        <p>High-frequency CBSE Class 12 Painting (049) Previous Year Board Questions with model answers &amp; examiner tips. Practised: <strong>${pyqDoneSet.size} / ${total}</strong>.</p>
+        <h2>CBSE Board-Style Practice Questions (1, 2 &amp; 6 Marks)</h2>
+        <p>CBSE Class 12 Painting (049) Board-Style Practice Questions (not claiming unverified past paper years) with model answers &amp; examiner tips. Practised: <strong>${pyqDoneSet.size} / ${total}</strong>.</p>
       </div>
 
       <div class="pyq-filter-bar">
@@ -708,7 +704,7 @@
           </div>
           <div style="display:flex;gap:8px;flex-wrap:wrap;">
             <button class="btn" id="expandAllPyqBtn">Expand All</button>
-            <button class="btn btn-primary" onclick="window.print()">Print PYQs</button>
+            <button class="btn btn-primary" onclick="window.print()">Print Practice Qs</button>
           </div>
         </div>
       </div>
@@ -760,20 +756,20 @@
           <p style="font-size:13.5px;color:var(--ink-muted);font-family:var(--font-sans);font-weight:400;">${escapeHtml(subtitle)}</p>
         </div>
         <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-          ${chPyq ? `<a href="#chapterPyqSection" class="btn btn-pyq" style="text-decoration:none;">Ch ${chapterObj.id} PYQs (${chPyq.questions.length})</a>` : ''}
+          ${chPyq ? `<a href="#chapterPyqSection" class="btn btn-pyq" style="text-decoration:none;">Ch ${chapterObj.id} Practice Qs (${chPyq.questions.length})</a>` : ''}
           <span class="nav-pill">${list.length} Artworks</span>
         </div>
       </div>
 
       ${list.length ? `<section class="artwork-grid">${list.map(renderArtworkCard).join('')}</section>`
-        : (!hasPyqResults ? `<div class="hero"><p>No artworks or PYQs matched "<strong>${escapeHtml(searchQuery)}</strong>".</p></div>` : '')}
+        : (!hasPyqResults ? `<div class="hero"><p>No artworks or questions matched "<strong>${escapeHtml(searchQuery)}</strong>".</p></div>` : '')}
 
       ${hasPyqResults ? `
         <section class="pyq-chapter-block" style="margin-top:26px;">
           <div class="pyq-chapter-head">
             <div>
-              <span class="brand-badge">Matching Board PYQs</span>
-              <h3>${matchingPyqs.length} PYQ Result(s) for "${escapeHtml(searchQuery)}"</h3>
+              <span class="brand-badge">Matching Practice Questions</span>
+              <h3>${matchingPyqs.length} Practice Question Result(s) for "${escapeHtml(searchQuery)}"</h3>
             </div>
           </div>
           ${matchingPyqs.map(renderPyqCardHtml).join('')}
@@ -785,10 +781,10 @@
           <div class="pyq-chapter-head">
             <div>
               <span class="brand-badge">CBSE Board Exam Questions</span>
-              <h3>Chapter ${chapterObj.id} Previous Year Questions (PYQs)</h3>
+              <h3>Chapter ${chapterObj.id} CBSE Board-Style Practice Questions</h3>
               <div class="pyq-weightage">${escapeHtml(chPyq.weightageNote)}</div>
             </div>
-            <button class="btn btn-pyq" id="openFullPyqBankBtn">Open Full PYQ Bank &rarr;</button>
+            <button class="btn btn-pyq" id="openFullPyqBankBtn">Open Full Practice Qs Bank &rarr;</button>
           </div>
           ${chPyq.questions.map(renderPyqCardHtml).join('')}
         </section>
@@ -820,7 +816,7 @@
           <button class="btn" id="backToChBtn">&larr; ${escapeHtml(ch.short)}</button>
           <button class="btn" id="prevArtBtn" ${art.id === 1 ? 'disabled' : ''}>${art.id === 1 ? '&larr; Prev' : `&larr; #${art.id - 1}`}</button>
           <button class="btn" id="nextArtBtn" ${art.id === ARTWORKS.length ? 'disabled' : ''}>${art.id === ARTWORKS.length ? 'Next &rarr;' : `#${art.id + 1} &rarr;`}</button>
-          <button class="btn btn-pyq" id="detailPyqBtn">Ch ${ch.id} PYQs</button>
+          <button class="btn btn-pyq" id="detailPyqBtn">Ch ${ch.id} Practice Qs</button>
         </div>
         <button class="btn ${isLearned ? 'btn-ok' : 'btn-primary'}" id="toggleLearnBtn">
           ${isLearned ? '✓ Learned' : 'Mark Learned'}
@@ -832,6 +828,7 @@
           <div class="detail-image-box" id="detailImgBox" title="Click for Full-Screen Zoom">
             <img src="${escapeHtml(art.image)}" alt="${escapeHtml(art.title)}" decoding="async" />
           </div>
+          ${art.imageNotice ? `<div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--warn-soft);border:1px solid var(--warn);color:var(--warn);font-size:12.5px;line-height:1.45;"><strong>Audit Notice:</strong> ${escapeHtml(art.imageNotice)}</div>` : ''}
           <div class="detail-image-actions">
             <button class="btn btn-primary" id="openZoomBtn">Full-Screen / Zoom</button>
             <button class="btn" onclick="window.print()">Print Sheet</button>

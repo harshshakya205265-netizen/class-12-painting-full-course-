@@ -1,4 +1,4 @@
-// CBSE Class 12 Painting (049) — Complete 29/29 Verified Dataset (Harsh Labs 3D Edition)
+// CBSE Class 12 Painting (049) — NCERT-Audited Dataset (Harsh Labs v9)
 const CHAPTERS = [
   {
     "id": 1,
@@ -75,7 +75,7 @@ const ARTWORKS = [
     "school": "Rajasthani School",
     "subSchool": "Mewar",
     "medium": "Water colour on paper (Tempera technique)",
-    "period": "Circa 18th Century CE (often cited c. 1628 CE in Ragamala series; NCERT notes 18th century Mewar Ragamala)",
+    "period": "Circa 1628 CE (17th Century CE; some NCERT/CBSE editions note 18th Century CE — verify in your textbook)",
     "collection": "National Museum, New Delhi",
     "image": "assets/images/01_maru_ragini.png",
     "expectedFile": "assets/images/01_maru_ragini.png",
@@ -443,7 +443,8 @@ const ARTWORKS = [
         "q": "What medium and technique were used in this painting?",
         "a": "Water colour on paper using the tempera technique."
       }
-    ]
+    ],
+    "imageNotice": "IMAGE AUDIT WARNING: This uploaded photo depicts a different Pahari painting (Krishna & Balarama pointing to a golden city in the clouds), NOT the prescribed Kangra painting showing bullock carts migrating to Vrindavana. Replace assets/images/07_nand_yashoda_vrindavana.jpg with the exact NCERT reproduction."
   },
   {
     "id": 8,
@@ -508,7 +509,7 @@ const ARTWORKS = [
     "subSchool": "Jahangir Period",
     "medium": "Water colour on paper (Tempera technique)",
     "period": "Circa 1618–1620 CE (Jahangir Period)",
-    "collection": "Maharaja Sawai Man Singh II Museum, Jaipur (NCERT also notes National Museum / Jahangir Nama reference)",
+    "collection": "Maharaja Sawai Man Singh II Museum, Jaipur (Note: verify against your NCERT edition; some guides cite National Museum, New Delhi)",
     "image": "assets/images/09_falcon_on_a_bird_rest.jpeg",
     "expectedFile": "assets/images/09_falcon_on_a_bird_rest.jpeg",
     "theme": "Naturalistic royal portrait of Emperor Jahangir's prized pet falcon (Bahri / Shahin) perched on a cushioned bird-rest.",
@@ -875,7 +876,8 @@ const ARTWORKS = [
         "q": "Where is 'Shiv and Sati' housed?",
         "a": "It is housed in the National Gallery of Modern Art (NGMA), New Delhi."
       }
-    ]
+    ],
+    "imageNotice": "IMAGE AUDIT WARNING: This uploaded photo is a black-and-white standing Shiva & Parvati illustration, NOT Nandalal Bose's 1908 sepia-brown wash painting of seated Shiva cradling Sati. Replace assets/images/15_shiv_and_sati.jpg with the exact NCERT reproduction."
   },
   {
     "id": 16,
@@ -1198,7 +1200,8 @@ const ARTWORKS = [
         "q": "What humanist message does M.F. Husain convey through his 'Mother Teresa' series?",
         "a": "It celebrates unconditional care, shelter, and dignity for the poorest, orphaned, and suffering members of society."
       }
-    ]
+    ],
+    "imageNotice": "IMAGE NOTE [Supplementary]: This is an authentic painting from M.F. Husain's Mother Teresa series, though NCERT reproduces the horizontal 1979–80 NGMA triptych composition."
   },
   {
     "id": 22,
@@ -1252,7 +1255,8 @@ const ARTWORKS = [
         "q": "Where is the print 'Children' preserved?",
         "a": "It is in the collection of the National Gallery of Modern Art (NGMA), New Delhi."
       }
-    ]
+    ],
+    "imageNotice": "IMAGE AUDIT WARNING: This uploaded photo is a different Somnath Hore woodcut (peasants with megaphone & flag), NOT his 1958 etching-with-aquatint \"Children\" (5 skeletal famine-stricken figures). Replace assets/images/22_children.jpg with the exact NCERT reproduction."
   },
   {
     "id": 23,
@@ -1315,7 +1319,7 @@ const ARTWORKS = [
     "artist": "Anupam Sud",
     "school": "Graphic Prints",
     "subSchool": "Modern Indian Printmaking (Group 8 — Lithograph / Etching)",
-    "medium": "Lithograph on paper (NCERT lists Lithograph; some references note Etching/Aquatint)",
+    "medium": "Lithograph on paper (CBSE/NCERT syllabus) [Supplementary: museum records also cite Etching/Aquatint]",
     "period": "1982 CE",
     "collection": "National Gallery of Modern Art (NGMA), New Delhi",
     "image": "assets/images/24_of_walls.jpeg",
@@ -1649,11 +1653,11 @@ const NATIONAL_FLAG = {
       "details": "Hoisted on 7 August 1906 at Parsee Bagan Square (Green Park), Calcutta during the Swadeshi / Anti-Partition movement. Composed of three horizontal stripes: Green (top) with 8 white blooming lotuses (representing 8 provinces), Yellow (middle) with 'Vande Mataram' in dark blue Devanagari script, and Red (bottom) with a white Sun on the right and a white Crescent & Star on the left."
     },
     {
-      "year": "1907 — Madam Bhikaiji Cama's Flag (Berlin Committee Flag)",
+      "year": "1907 — Madam Bhikaiji Cama's Flag (Berlin Committee Flag) [Supplementary]",
       "details": "Hoisted by Madam Bhikaiji Cama in Stuttgart, Germany (1907). Similar tricolour design with saffron/orange on top (with stars/lotuses), yellow in the middle ('Vande Mataram'), and green at the bottom (sun and crescent)."
     },
     {
-      "year": "1917 — Home Rule Movement Flag",
+      "year": "1917 — Home Rule Movement Flag [Supplementary]",
       "details": "Used by Dr. Annie Besant and Bal Gangadhar Tilak. Featured 5 red and 4 green alternating horizontal stripes, 7 white stars in the Saptarishi (Ursa Major) constellation, a crescent and star, and the Union Jack in the top-left canton."
     },
     {
@@ -1661,7 +1665,7 @@ const NATIONAL_FLAG = {
       "details": "Designed by Pingali Venkayya and presented to Mahatma Gandhi at the AICC session in Bezwada (Vijayawada). Initially had Red (Hindus) and Green (Muslims); on Gandhi's suggestion, a White stripe (for remaining communities & peace) and a blue Spinning Wheel (Charkha — symbol of self-reliance and progress) were added across the stripes."
     },
     {
-      "year": "1931 — Swaraj Flag (Karachi Congress Resolution)",
+      "year": "1931 — Swaraj Flag (Karachi Congress Resolution) [Supplementary]",
       "details": "Adopted in 1931 as the official flag of the Indian National Congress: Saffron at top, White in the middle with a dark blue Charkha, and Green at the bottom—explicitly given secular, non-communal symbolic meanings."
     },
     {
@@ -2258,12 +2262,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 1,
     "chapterTitle": "Chapter 1: Rajasthani School of Painting",
-    "weightageNote": "CBSE Board Pattern: Usually 1–2 MCQs (1M), 1–2 Short Answers (2M), and 1 Long Answer (6M) from Origin/Development, Main Features, or Compositional Appreciation of Mewar/Kishangarh/Jaipur/Bikaner/Jodhpur paintings.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Usually 1–2 MCQs (1M), 1–2 Short Answers (2M), and 1 Long Answer (6M) from Origin/Development, Main Features, or Compositional Appreciation of Mewar/Kishangarh/Jaipur/Bikaner/Jodhpur paintings.",
     "questions": [
       {
         "id": "pyq-1-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Which sub-school of Rajasthani Miniature Painting is renowned for elongated faces, sharp pointed noses, arched eyebrows, and lotus-petal shaped eyes?",
         "a": "Kishangarh sub-school (exemplified by Nihal Chand's famous painting 'Radha (Bani-Thani)').",
         "tip": "Always write the exact sub-school name 'Kishangarh' and mention 'Nihal Chand' if asked for the master artist."
@@ -2271,7 +2275,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-1-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Name the artist and sub-school of the Rajasthani painting 'Bharat Meets Rama at Chitrakuta'.",
         "a": "Artist: Guman | Sub-school: Jaipur (Rajasthani School of Miniature Painting).",
         "tip": "Remember: Guman = Jaipur = 49 figures in continuous narration."
@@ -2279,7 +2283,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-1-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How has the artist Sahibdin created a sense of desert landscape and rhythmic movement in 'Maru-Ragini'?",
         "a": "Sahibdin used a bright, flat yellow background topped by a deep dark-blue sky band to evoke the scorching Thar desert. Rhythmic forward movement is created through the diagonal striding posture of the decorated camel carrying Dhola and Maru, the marching royal attendants carrying sticks and swords, and the swiftly running white hunting dog in the lower-left foreground.",
         "tip": "For 2-mark answers (~100 words), cover both: (1) desert colour symbolism, and (2) movement through figures/camel/dog."
@@ -2287,7 +2291,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-1-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Explain the technique of 'Continuous Narration' with reference to any Rajasthani painting from your syllabus.",
         "a": "Continuous narration depicts multiple sequential episodes of a story within a single pictorial frame by repeating the main characters. In Guman's Jaipur painting 'Bharat Meets Rama at Chitrakuta', 49 figures illustrate the entire emotional reunion simultaneously—Bharat prostrating before Rama, Rama embracing his widowed mothers, sages counselling the brothers, and the royal retinue departing. Similarly, Nuruddin's 'Krishna on Swing' (Bikaner) uses two horizontal panels to show two sequential moments.",
         "tip": "Mentioning both 'Bharat Meets Rama at Chitrakuta' (49 figures) and 'Krishna on Swing' (two panels) secures full 2/2 marks."
@@ -2295,7 +2299,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-1-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Discuss the origin, development, and main stylistic characteristics of the Rajasthani School of Miniature Painting. Appreciate any one prescribed painting from this school on the basis of Title, Artist, Sub-School, Medium, Subject-Matter, and Compositional Arrangement.",
         "a": "Origin & Development: The Rajasthani School flourished between the 16th and 19th centuries CE in the Rajput courts of Rajasthan (Mewar, Marwar/Jodhpur, Bikaner, Kishangarh, Bundi, Jaipur). Rooted in indigenous Western Indian Jain manuscript art and energized by the Bhakti movement (Vaishnavism, Gita Govinda, Rasikapriya, Ragamala, Ramayana), it later absorbed refined linework and shading from Mughal ateliers.\n\nMain Characteristics: (1) Bold primary colours (red, yellow, blue, green) with symbolic emotional meaning; (2) Profile faces (ek-chashm) with expressive lotus/fish-shaped eyes; (3) Devotional and romantic themes (Krishna-Radha, Nayak-Nayika, Barahmasa, Ragamala); (4) Stylized nature (decorative trees, swirling clouds, lotus ponds); (5) Ornate costumes and Devanagari inscriptions.\n\nAppreciation — Radha (Bani-Thani): Artist: Nihal Chand | Sub-school: Kishangarh | Medium: Water colour on paper (Tempera) | Subject: Idealized lyrical portrait of Radha modelled on poetess Bani-Thani under patron Raja Sawant Singh. Composition: Elongated profile face, receding forehead, sharp pointed nose and chin, thin arched eyebrows, lotus-petal eyes tinted pink, wavy lock of hair on cheek, transparent gold-bordered odhani held delicately in left hand, two pink lotus buds in right hand, set against a deep indigo-blue backdrop.",
         "tip": "CBSE 6-Mark Golden Format: Always use headings -> (1) Origin & Development, (2) 5 Main Features, (3) Artwork Appreciation with Title, Artist, Sub-school, Medium, Subject, Composition & Colours."
@@ -2305,12 +2309,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 2,
     "chapterTitle": "Chapter 2: Pahari School of Painting",
-    "weightageNote": "CBSE Board Pattern: High-frequency 2-Mark contrast between Basohli and Kangra styles, plus 6-Mark long question on Origin/Development & appreciation of 'Krishna with Gopis' or 'Nand, Yashoda and Krishna Going to Vrindavana'.",
+    "weightageNote": "CBSE Board-Style Practice Focus: High-frequency 2-Mark contrast between Basohli and Kangra styles, plus 6-Mark long question on Origin/Development & appreciation of 'Krishna with Gopis' or 'Nand, Yashoda and Krishna Going to Vrindavana'.",
     "questions": [
       {
         "id": "pyq-2-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Which literary work inspired Manku's 1730 CE Basohli miniature 'Krishna with Gopis'?",
         "a": "Jayadeva's Sanskrit devotional poem 'Gita Govinda'.",
         "tip": "Remember: Basohli 'Krishna with Gopis' -> Manku -> Gita Govinda (1730 CE)."
@@ -2318,7 +2322,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-2-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Name the artist and sub-school of 'Nand, Yashoda and Krishna with Kinsmen Going to Vrindavana'.",
         "a": "Artist: Nainsukh | Sub-school: Kangra (Pahari School of Miniature Painting).",
         "tip": "Follow the exact CBSE syllabus attribution: Nainsukh, Kangra."
@@ -2326,7 +2330,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-2-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Differentiate between the Basohli and Kangra sub-schools of Pahari Miniature Painting with reference to the prescribed artworks.",
         "a": "Basohli (e.g., Manku's 'Krishna with Gopis') is bold, vigorous, and folk-rooted—characterized by fiery flat burnt-orange backgrounds, thick red borders, large passionate eyes, and stylized geometric trees. In contrast, Kangra (e.g., Nainsukh's 'Nand, Yashoda and Krishna Going to Vrindavana') is lyrical, soft, and naturalistic—featuring delicate rhythmic lines, soothing pastel/earthy palettes, realistic Himalayan landscapes, and tender human expressions.",
         "tip": "Writing a direct point-by-point contrast (Colours, Lines, Nature, Mood) guarantees full 2 marks."
@@ -2334,7 +2338,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-2-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Describe the human values and rural life depicted in 'Nand, Yashoda and Krishna with Kinsmen Going to Vrindavana'.",
         "a": "The painting illustrates the Bhagavata Purana episode of the cowherd community migrating from Gokul to Vrindavana for Krishna's safety. It reflects collective family unity, mutual care, and simple rural harmony: Nanda and Yashoda travel in wooden bullock carts with young Krishna and Balarama, while villagers walk together herding cattle and carrying earthen pots, spinning wheels, and household bundles.",
         "tip": "CBSE loves 'human values' questions—always highlight unity, protection of children, and community harmony."
@@ -2342,7 +2346,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-2-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Write an essay on the origin, development, and salient features of the Pahari School of Miniature Painting. Critically appreciate 'Krishna with Gopis' by Manku.",
         "a": "Origin & Development: The Pahari School flourished between the 17th and 19th centuries CE in the Himalayan foothills (Jammu, Himachal Pradesh, Uttarakhand)—major centres being Basohli, Guler, Kangra, Chamba, and Garhwal. After Mughal patronage declined, skilled artists migrated to hill courts, blending Mughal technical delicacy with deep Rajput Vaishnava devotion.\n\nSalient Features: (1) Deep lyrical celebration of Krishna-Radha bhakti (Gita Govinda, Bhagavata Purana); (2) Poetic treatment of Himalayan hills, rivers, trees, and seasons; (3) Delicate feminine grace and emotional expressiveness; (4) Evolution from bold Basohli primaries to soft Kangra pastels; (5) Fine rhythmic lines and intricate ornamentation.\n\nAppreciation — Krishna with Gopis: Artist: Manku (Manaku) | Sub-school: Basohli (1730 CE) | Medium: Water colour on paper (Tempera) | Collection: National Museum, New Delhi. Subject: Divine love between Krishna and Gopis from Gita Govinda. Composition: Blue-complexioned Krishna wearing a yellow pitambara and peacock crown stands centrally amidst five adoring Gopis in colourful ghaghras and cholis. A glowing burnt-orange flat background, thick red border, stylized varied green trees, and the dark wavy Yamuna river with white ripples below create unmistakable Basohli energy.",
         "tip": "Include the museum collection ('National Museum, New Delhi') and '1730 CE' for extra polish."
@@ -2352,12 +2356,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 3,
     "chapterTitle": "Chapter 3: Mughal School of Painting",
-    "weightageNote": "CBSE Board Pattern: Very high weightage! Expect 1M MCQs on Emperors/Titles (Nadir-ul-Asr), 2M on Akbar's secularism or Jahangir's naturalism, and 6M on Golden Period / Evolution of Mughal Art.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Very high weightage! Expect 1M MCQs on Emperors/Titles (Nadir-ul-Asr), 2M on Akbar's secularism or Jahangir's naturalism, and 6M on Golden Period / Evolution of Mughal Art.",
     "questions": [
       {
         "id": "pyq-3-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Which Mughal painter was honoured by Emperor Jahangir with the title 'Nadir-ul-Asr' (Wonder of the Age), and which prescribed painting did he create?",
         "a": "Ustad Mansoor — he painted 'Falcon on a Bird-Rest' (c. 1618–1620 CE).",
         "tip": "One of the most repeated 1-mark questions in CBSE Board history!"
@@ -2365,7 +2369,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-3-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "During which emperor's reign was 'Kabir and Raidas' painted, and who was its artist?",
         "a": "Shah Jahan's reign (c. 1640 CE), painted by Ustad Faquirullah Khan.",
         "tip": "Do not confuse with Akbar or Jahangir—Kabir & Raidas = Shah Jahan (Dara Shukoh's influence) = Ustad Faquirullah Khan."
@@ -2373,7 +2377,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-3-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How does Miskin's 'Krishna Lifting Mount Govardhan' reflect Emperor Akbar's policy of religious harmony (Sulh-i-Kul)?",
         "a": "Although a Mughal Muslim ruler, Emperor Akbar deeply respected Indian culture and commissioned his royal atelier to translate and illustrate Hindu scriptures like the Harivamsha, Razmnama (Mahabharata), and Ramayana. Miskin's masterpiece depicts Lord Krishna with utmost reverence—standing centrally in larger scale with a yellow pitambara, sheltering Braj villagers beneath Persian-styled swirling rocks—proving Akbar's secular patronage.",
         "tip": "Mention 'Harivamsha' and 'Persian-Indian stylistic fusion' to get full marks."
@@ -2381,7 +2385,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-3-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Describe how Haji Madni handles the nocturnal atmosphere and vast crowd in 'Marriage Procession of Dara Shukoh'.",
         "a": "Haji Madni creates a dazzling night wedding scene by contrasting a dark starry sky with bursting golden fireworks, tall illuminated poles, and attendants carrying glowing candle-lanterns and torches. Despite depicting dozens of nobles, horsemen, elephants with kettledrums, and the welcoming bride's party, every figure has distinct attire and facial expression, with Prince Dara Shukoh (in pearl sehra) and Emperor Shah Jahan (with a glowing green-gold halo) clearly highlighted at the centre.",
         "tip": "Always specify 'Provincial Mughal (Awadh/Oudh), c. 1740–1750 CE' when writing about Haji Madni."
@@ -2389,7 +2393,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-3-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Trace the origin, evolution, and main characteristics of the Mughal School of Miniature Painting from Akbar to Provincial Mughal times. Appreciate 'Falcon on a Bird-Rest' OR 'Kabir and Raidas'.",
         "a": "Origin & Evolution: Born from the fusion of Persian Safavid miniature elegance (brought by Humayun's Persian masters Mir Sayyid Ali and Abdus Samad) and indigenous Indian naturalism. Under Akbar (1556–1605), royal karkhanas produced dynamic illustrated manuscripts (Hamzanama, Harivamsha, Akbarnama). Under Jahangir (1605–1627)—the Golden Age—focus shifted to scientific bird/animal studies (Ustad Mansoor) and refined portraiture. Under Shah Jahan (1628–1658), art became opulent and lyrical with ornate golden borders, though spiritual themes like 'Kabir and Raidas' also thrived. After Aurangzeb's austerity, artists moved to Provincial Mughal centres like Awadh (Haji Madni).\n\nMain Characteristics: (1) Naturalistic portraiture and realistic anatomy; (2) Fine calligraphy and ornate floral/gold borders (hashiya); (3) Realistic depiction of birds, animals, and court splendour; (4) Three-dimensional perspective and delicate shading; (5) Crowded yet well-organized historical scenes.\n\nAppreciation — Kabir and Raidas: Artist: Ustad Faquirullah Khan | Period: Shah Jahan (c. 1640 CE) | Medium: Water colour on paper (Tempera) | Collection: National Museum, New Delhi. Composition: Saint Kabir weaves cloth on a ground-stretched handloom outside a modest mud hut while Saint Raidas sits opposite on a woven mat holding a rosary. The muted monochromatic brown-and-ochre palette avoids courtly pomp and radiates humility, spiritual brotherhood, and quiet Indian rural dignity, framed within a delicate Mughal floral border.",
         "tip": "Structure chronologically: Humayun -> Akbar -> Jahangir (Golden Age) -> Shah Jahan -> Provincial Mughal."
@@ -2399,12 +2403,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 4,
     "chapterTitle": "Chapter 4: Deccan School of Painting",
-    "weightageNote": "CBSE Board Pattern: Classic 2-Mark comparison ('Chand Bibi Playing Polo' vs Jodhpur 'Chaugan Players'), plus 2M/6M on Hyderabad & Golconda Deccan School aesthetics.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Classic 2-Mark comparison ('Chand Bibi Playing Polo' vs Jodhpur 'Chaugan Players'), plus 2M/6M on Hyderabad & Golconda Deccan School aesthetics.",
     "questions": [
       {
         "id": "pyq-4-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Identify the sub-school of the Deccan painting 'Hazrat Nizamuddin Auliya and Amir Khusro'.",
         "a": "Hyderabad sub-school (Deccan School of Painting, c. 1750–1770 CE; Artist: Unknown).",
         "tip": "Remember both Deccan prescribed artworks have Artist = Unknown (Hyderabad = Nizamuddin Auliya; Golconda = Chand Bibi)."
@@ -2412,7 +2416,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-4-2",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How is 'Chand Bibi Playing Polo (Chaugan)' (Golconda) different in composition from Dana's 'Chaugan Players' (Jodhpur)?",
         "a": "In Golconda's 'Chand Bibi Playing Polo', four royal women ride four differently coloured horses (white, yellow, black, brown) on an undulating green hillside, directed by a standing female referee in purple below. The foreground features a silvery lotus pond with pink lotuses and white wading birds, and the high horizon displays rocky Deccan hills, forts, and palaces. In contrast, Jodhpur's 'Chaugan Players' has six riders on a flat pistachio-green ground with no referee, lotus pond, or fort horizon.",
         "tip": "This comparison is a favourite CBSE Board question—memorize the 4 exact differences!"
@@ -2420,7 +2424,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-4-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Describe the spiritual atmosphere and visual symbolism in 'Hazrat Nizamuddin Auliya and Amir Khusro'.",
         "a": "Seated on a yellow woven mat on a peaceful terrace, the white-bearded Sufi saint Hazrat Nizamuddin Auliya wears a simple green robe and Sufi cap with a radiant golden rayed halo behind his head signifying spiritual enlightenment. Opposite him, his disciple Amir Khusro kneels in a floral yellow robe playing a stringed instrument as devotional musical offering. Between them rest a red-bound holy book, a brass lamp/incense holder, and an offering tray, backed by blooming red flowers against a tranquil blue sky.",
         "tip": "Highlight the Guru-Shishya / Pir-Murid devotion and the golden rayed halo."
@@ -2428,7 +2432,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-4-4",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Explain the origin, development, and unique characteristics of the Deccan School of Miniature Painting. Appreciate 'Chand Bibi Playing Polo (Chaugan)' in detail.",
         "a": "Origin & Development: The Deccan School flourished from the 16th to 19th centuries CE in the southern sultanates of Bijapur, Ahmednagar, Golconda, and later Hyderabad. It evolved independently from Mughal art by synthesizing Persian, Turkish, Vijayanagara/South Indian, and later Mughal elements.\n\nMain Characteristics: (1) Jewel-like, rich, luminous colour harmonies (deep lapis blues, lush greens, gold, rich reds); (2) Tall, graceful, elongated human figures with ornate floral Deccani textiles; (3) Dreamy, poetic, high-horizon landscapes with rocky hills, forts, and domed palaces; (4) Decorative foregrounds featuring lotus ponds and birds; (5) Themes celebrating Sufi mysticism, royal leisure, and courageous queens.\n\nAppreciation — Chand Bibi Playing Polo (Chaugan): Artist: Unknown | Sub-school: Golconda (c. 1750 CE) | Medium: Water colour on paper (Tempera) | Collection: National Museum, New Delhi. Depicts Queen Chand Bibi and three companions playing polo on white, yellow, black, and brown horses converging on a white ball, with a purple-clad referee below, a lotus-and-heron pond in the foreground, and a rocky fort horizon under a blue moonlit sky.",
         "tip": "Mention the 4 main Deccan centres: Bijapur, Ahmednagar, Golconda, and Hyderabad."
@@ -2438,12 +2442,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 5,
     "chapterTitle": "Chapter 5: Bengal School & Indian National Flag",
-    "weightageNote": "CBSE Board Pattern: Guaranteed questions every year! Includes Bengal School Wash Technique, Contribution of Artists to Freedom Movement, Evolution of Indian National Flag (1906, 1921, 1947), and appreciation of 'Journey's End', 'Shiv and Sati', 'Radhika', or 'Meghdoot'.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Guaranteed questions every year! Includes Bengal School Wash Technique, Contribution of Artists to Freedom Movement, Evolution of Indian National Flag (1906, 1921, 1947), and appreciation of 'Journey's End', 'Shiv and Sati', 'Radhika', or 'Meghdoot'.",
     "questions": [
       {
         "id": "pyq-5-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "On which date was the present Indian National Flag adopted by the Constituent Assembly, and what is its standard length-to-width ratio?",
         "a": "Adopted on 22 July 1947; standard length-to-width ratio is 3 : 2.",
         "tip": "Never confuse 22 July 1947 (flag adoption) with 15 August 1947 (Independence Day)."
@@ -2451,7 +2455,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-5-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Who painted 'Journey's End' (1913) and what distinctive technique did he pioneer?",
         "a": "Abanindranath Tagore — he pioneered the Japanese-influenced Water colour Wash and Tempera technique of the Bengal School.",
         "tip": "Abanindranath Tagore = Father of Bengal School + Wash Technique."
@@ -2459,7 +2463,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-5-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Explain the symbolic meaning of the three colour bands and the Ashoka Chakra in the Indian National Flag.",
         "a": "Indian Saffron (top) symbolizes courage, strength, and selfless sacrifice. White (middle) stands for truth, peace, and purity. India Green (bottom) represents fertility, growth, and auspiciousness. The 24-spoked Navy Blue Ashoka Chakra at the centre (taken from the Sarnath Lion Capital) symbolizes Dharma (righteousness), continuous progress ('motion is life'), and the 24 hours of the day.",
         "tip": "Always state the exact count: '24 spokes' and 'Navy Blue' (not black) and 'Sarnath Lion Capital'."
@@ -2467,7 +2471,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-5-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How does Abanindranath Tagore evoke deep human pathos in 'Journey's End'?",
         "a": "Through the poignant image of an overloaded desert camel collapsing onto the sands at twilight. Its folded forelegs, strained hind legs, stretched neck, half-closed eyes, and slightly open mouth express silent pain and lifelong exhaustion. The misty crimson-orange sunset wash merging into dark earthy browns turns the camel into a universal allegory of human toil and the end of life's journey.",
         "tip": "Use the keywords: 'wash technique', 'pathos', 'allegory of lifelong toil', and 'crimson sunset'."
@@ -2475,7 +2479,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-5-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Describe the origin, nationalist spirit, and main features of the Bengal School of Painting. Also trace the three major stages in the evolution of the Indian National Flag (1906, 1921, 1947).",
         "a": "Bengal School Origin & Features: Emerged in early 20th-century Calcutta under E.B. Havell and Abanindranath Tagore as a Swadeshi cultural revival against colonial British academic art. Drawing inspiration from Ajanta murals, Rajput/Mughal miniatures, and Japanese wash technique, artists like Nandalal Bose, M.A.R. Chughtai, and Ram Gopal Vijaivargiya created misty, poetic, deeply Indian artworks filled with linear rhythm, soft atmospheric washes, and literary/mythological themes.\n\nEvolution of Indian National Flag:\n1. First Stage (1906 — Calcutta Flag): Hoisted 7 Aug 1906 at Parsee Bagan Square, Calcutta. Three horizontal bands—Green (8 white lotuses), Yellow ('Vande Mataram' in Devanagari), Red (white Sun and Crescent).\n2. Middle Stage (1921 — Pingali Venkayya / Gandhi Flag): Designed by Pingali Venkayya at Bezwada. Featured White (peace/other communities), Green, and Red bands with a blue Charkha (spinning wheel) across them symbolizing self-reliance.\n3. Final Stage (1947 — Present Tiranga): Adopted 22 July 1947 (ratio 3:2). Saffron (courage/sacrifice), White (truth/peace), Green (growth/prosperity), with the Charkha replaced by the 24-spoked Navy Blue Ashoka Chakra from Sarnath.",
         "tip": "This 6-mark question is a CBSE classic—writing the 3 flag stages with exact years (1906, 1921, 1947) and details guarantees 6/6."
@@ -2485,12 +2489,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 6,
     "chapterTitle": "Chapter 6: Modern Indian Paintings",
-    "weightageNote": "CBSE Board Pattern: Focuses on Modern Trends in Indian Art — Raja Ravi Varma (Academic Oil), Jamini Roy (Folk Revival), Amrita Sher-Gil (Rural Post-Impressionism), and M.F. Husain (Faceless Universal Mother Teresa).",
+    "weightageNote": "CBSE Board-Style Practice Focus: Focuses on Modern Trends in Indian Art — Raja Ravi Varma (Academic Oil), Jamini Roy (Folk Revival), Amrita Sher-Gil (Rural Post-Impressionism), and M.F. Husain (Faceless Universal Mother Teresa).",
     "questions": [
       {
         "id": "pyq-6-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Which Bengal rural folk tradition inspired Jamini Roy's 'Mother and Child'?",
         "a": "Kalighat Patua (Patachitra) folk art of rural Bengal.",
         "tip": "Jamini Roy = Kalighat Patua folk art + bold black outlines + flat colours + huge almond eyes."
@@ -2498,7 +2502,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-6-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Why did M.F. Husain leave Mother Teresa's face blank/dark in his 'Mother Teresa' painting?",
         "a": "To elevate her beyond an individual portrait into a universal symbol of selfless motherhood, compassion, and care for suffering humanity.",
         "tip": "Keywords: 'universal motherhood', 'iconic white sari with blue border'."
@@ -2506,7 +2510,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-6-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How did Raja Ravi Varma fuse European academic oil technique with Indian mythology in 'Rama Vanquishing the Pride of the Ocean'?",
         "a": "Raja Ravi Varma used European oil-on-canvas realism—accurate human anatomy, dramatic chiaroscuro (light and shadow), perspective, and churning white-foamed ocean waves—to depict the Valmiki Ramayana scene where an angered Lord Rama draws his bow on coastal rocks while Ocean God Varuna and his consorts rise pleadingly from the sea.",
         "tip": "Mention 'Oil on canvas' and 'Sri Chitra Art Gallery, Thiruvananthapuram'."
@@ -2514,7 +2518,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-6-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Describe the compositional framing and rural dignity captured in Amrita Sher-Gil's 'Haldi Grinders' (1940).",
         "a": "Two dark-green vertical tree trunks frame the courtyard like a stage curtain, drawing focus to two veiled rural women in vivid green, red, and ivory-white saris turning a stone chakki together to grind turmeric, with a young girl seated in front. By simplifying forms into bold flat colour planes and keeping faces veiled, Sher-Gil honours the quiet collective dignity of Indian village women.",
         "tip": "Mention '1940', 'Oil on canvas', 'NGMA New Delhi', and 'Post-Impressionist flat colour planes'."
@@ -2522,7 +2526,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-6-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Evaluate the modern trends in Indian painting during the 20th century by comparing the artistic styles of any two prescribed Modern Indian painters (Raja Ravi Varma, Jamini Roy, Amrita Sher-Gil, M.F. Husain).",
         "a": "Modern Indian painting evolved through bold experimentation—moving from colonial academic realism toward indigenous folk roots and expressive modernism.\n\n1. Jamini Roy ('Mother and Child', Tempera, NGMA): Rejected Western oil illusionism and turned to Bengal's Kalighat Patua folk scrolls. Used sweeping bold black outlines, flat unshaded earthy pigments (indigo blue, ochre, terracotta, white dots), and large stylized almond-shaped eyes. The sweeping curved sari border wraps around mother and child as a warm emblem of maternal love.\n\n2. M.F. Husain ('Mother Teresa', Oil & Acrylic on canvas, NGMA): Founding member of the Progressive Artists' Group who blended Cubist/Expressionist flat planes with Indian emotional humanism. His faceless Mother Teresa, instantly recognized by her white sari with blue stripes, shelters orphans and the sick—symbolizing universal compassion.\n\nTogether, these masters proved that modern Indian art could be simultaneously global in form and deeply Indian in soul.",
         "tip": "You can substitute Amrita Sher-Gil or Raja Ravi Varma depending on which two you remember best—just include Medium, Style, Visual Analysis & Collection for both."
@@ -2532,12 +2536,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 7,
     "chapterTitle": "Chapter 7: Graphic Prints",
-    "weightageNote": "CBSE Board Pattern: Very scoring chapter! Expect 1M MCQs on Printmaking Mediums (Etching/Aquatint/Lithograph), 2M on Social Themes ('Children', 'Of Walls'), and 6M on Contemporary Indian Graphic Prints.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Very scoring chapter! Expect 1M MCQs on Printmaking Mediums (Etching/Aquatint/Lithograph), 2M on Social Themes ('Children', 'Of Walls'), and 6M on Contemporary Indian Graphic Prints.",
     "questions": [
       {
         "id": "pyq-7-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Match the prescribed Graphic Prints with their artists: (a) Children, (b) Devi, (c) Of Walls, (d) Man, Woman and Tree.",
         "a": "(a) Children — Somnath Hore | (b) Devi — Jyoti Bhatt | (c) Of Walls — Anupam Sud | (d) Man, Woman and Tree — K. Laxma Goud.",
         "tip": "All 4 prescribed Graphic Prints are housed at NGMA, New Delhi!"
@@ -2545,7 +2549,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-7-2",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How does Somnath Hore's 'Children' (1958) act as a powerful protest against the 1943 Bengal Famine?",
         "a": "Using stark monochrome etching with aquatint, Somnath Hore depicts five skeletal, severely malnourished figures (four children clinging to a mother) with sharply protruding ribcages, bloated bellies, stick-thin limbs, and huge hollow staring eyes. Stripping away all decorative beauty, the raw acid-bitten textures mirror real 'wounds' of hunger and social neglect.",
         "tip": "Keywords: '1943 Bengal Famine', 'Etching with Aquatint (1958)', 'skeletal anatomy / protruding ribs'."
@@ -2553,7 +2557,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-7-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "Explain the feminist and psychological symbolism in Anupam Sud's 'Of Walls' (1982).",
         "a": "In this stark monochrome lithograph, a woman wrapped in a white sari sits alone against a weathered brick wall covered with faint folk drawings of past domestic joy. Her face is a completely black void, symbolizing the erasure of a widow's identity and voice by social barriers ('walls'). The cropped bare male legs in the lower-right foreground heighten the mood of abandonment, distance, or loss.",
         "tip": "Mention: 'Lithograph (1982)', 'faceless black void', 'brick wall with folk drawings', and 'cropped male legs'."
@@ -2561,7 +2565,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-7-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How does Jyoti Bhatt blend folk art, Tantric symbolism, and modern printmaking in 'Devi' (1970)?",
         "a": "Jyoti Bhatt combines a frontal folk-style face of Goddess Devi (adorned with cheek flowers and a single vivid crimson bindi) with a deeply textured brown coiled Kundalini serpent body below. Inside two dark circular coils sit finely etched folk figures symbolizing cosmic union, flanked by calligraphic inscriptions—fusing Gujarat folk heritage with Baroda intaglio printmaking.",
         "tip": "Don't forget the single bright red bindi contrast on an otherwise monochrome/brown etched print!"
@@ -2569,7 +2573,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-7-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Discuss the development of contemporary Indian Graphic Printmaking and critically appreciate any two prescribed Graphic Prints from your syllabus.",
         "a": "Contemporary Indian printmaking gained momentum in the mid-20th century through art centres like Santiniketan, Baroda, and Delhi's Group 8, enabling artists to use intaglio (etching, aquatint) and lithography for bold social critique and indigenous symbolism.\n\n1. 'Man, Woman and Tree' by K. Laxma Goud (Etching & Aquatint, 1980–90, NGMA): Celebrates rural Telangana intimacy and harmony with nature. A village woman in a dotted sari and a mustachioed man gaze quietly at each other as their lower bodies merge organically into finely hatched bushes beneath four tall, lacy-canopied trees.\n\n2. 'Of Walls' by Anupam Sud (Lithograph, 1982, NGMA): Addresses female isolation and widowhood. A hooded woman with a pitch-black faceless void sits beside a brick wall etched with faded folk motifs, contrasted with cropped bare legs in the foreground.\n\nBoth works demonstrate masterful control over monochrome tonal textures and deeply empathetic Indian storytelling.",
         "tip": "Always state the exact printmaking medium for each print (Etching & Aquatint vs Lithograph)."
@@ -2579,12 +2583,12 @@ const CHAPTER_PYQS = [
   {
     "chapterId": 8,
     "chapterTitle": "Chapter 8: Modern Indian Sculptures",
-    "weightageNote": "CBSE Board Pattern: Expect 1M MCQs on Materials (Bronze / Cement-Concrete / Oxidised Copper), 2M on Dignity of Labour ('Triumph of Labour') or 'Cries Unheard', and 6M on Modern Indian Sculpture.",
+    "weightageNote": "CBSE Board-Style Practice Focus: Expect 1M MCQs on Materials (Bronze / Cement-Concrete / Oxidised Copper), 2M on Dignity of Labour ('Triumph of Labour') or 'Cries Unheard', and 6M on Modern Indian Sculpture.",
     "questions": [
       {
         "id": "pyq-8-1",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "Which sculptor created 'Santhal Family' (1938), what medium did he use, and where is it located?",
         "a": "Ramkinkar Baij | Medium: Cement and Concrete (with laterite pebbles) | Location: Kala Bhavana, Visva-Bharati University, Santiniketan.",
         "tip": "Remember: Santhal Family is the ONLY prescribed sculpture in Santiniketan (all other 3 are at NGMA, New Delhi)."
@@ -2592,7 +2596,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-8-2",
         "marks": 1,
-        "tag": "CBSE Board-Pattern Practice (1 Mark)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (1 Mark)",
         "q": "What unique materials and technique did P.V. Janakiram use for his 1970 sculpture 'Ganesha'?",
         "a": "Oxidised copper sheets, tin, and welded copper wires using the hammered repoussé sheet-metal technique.",
         "tip": "Keywords: 'Madras Art Movement', 'Oxidised copper & wires', 'Repoussé technique'."
@@ -2600,7 +2604,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-8-3",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How does Debi Prasad Roy Chowdhury glorify the dignity of manual labour in 'Triumph of Labour' (1954)?",
         "a": "Sculpted in bronze and cement with Rodin-inspired anatomical realism, four bare-bodied, muscular Indian labourers strain together using long wooden poles as levers to move a massive rock. Their unified diagonal thrust, tense sinews, and collective grit elevate ordinary working-class Indians into heroic nation-builders, proving that unity overcomes impossible obstacles.",
         "tip": "Mention both locations: NGMA New Delhi & Marina Beach, Chennai."
@@ -2608,7 +2612,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-8-4",
         "marks": 2,
-        "tag": "CBSE Board-Pattern Practice (2 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (2 Marks)",
         "q": "How do form and gesture express human anguish in Amarnath Sehgal's 'Cries Unheard' (1958)?",
         "a": "Amarnath Sehgal casts three drastically elongated, emaciated bronze figures—a man, woman, and child—standing on a flat base. Their stick-thin arms shoot skyward and their hollow mouths gape open in silent screams for justice. Echoing modernist expressionism, the stripped-down gaunt silhouettes create an unforgettable plea against poverty and social indifference.",
         "tip": "Mention: '1958', 'Bronze', 'President of India Award', and '3 figures (man, woman, child)'."
@@ -2616,7 +2620,7 @@ const CHAPTER_PYQS = [
       {
         "id": "pyq-8-5",
         "marks": 6,
-        "tag": "CBSE Board-Pattern Practice (6 Marks)",
+        "tag": "CBSE BOARD-STYLE PRACTICE QUESTION (6 Marks)",
         "q": "Trace the journey of Modern Indian Sculpture from academic monumental realism to indigenous experimentation by appreciating any two prescribed sculptures from your syllabus.",
         "a": "Modern Indian sculpture broke away from colonial portrait busts to celebrate Indian workers, tribal vitality, humanist protest, and temple craft.\n\n1. 'Santhal Family' by Ramkinkar Baij (1938, Cement & Concrete with laterite pebbles, Kala Bhavana, Santiniketan): Widely hailed as India's first truly modern outdoor sculpture. Using rugged, affordable local concrete instead of marble or bronze, Baij depicts a striding tribal Santhal man carrying a balanced shoulder-pole (with a child in one basket and belongings in the other), his wife beside him, and a family dog trotting underneath. Its rough earthy texture blends organically with nature.\n\n2. 'Ganesha' by P.V. Janakiram (1970, Oxidised Copper, Tin & Copper Wires, NGMA New Delhi): A pioneer of the Madras Art Movement, Janakiram adapted traditional South Indian temple metal repoussé (kavacha) into sleek contemporary sculpture. His frontal Ganesha features a geometric crown encircled by a wire halo, swirling ears, curving trunk, and welded linear wire patterns.\n\nBoth works showcase bold material innovation rooted deeply in Indian cultural identity.",
         "tip": "Contrasting two totally different mediums (e.g., Concrete outdoor 'Santhal Family' vs Metal Repoussé 'Ganesha', or Bronze 'Triumph of Labour' vs 'Cries Unheard') impresses CBSE examiners."
