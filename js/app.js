@@ -196,6 +196,15 @@
     themeToggleBtn.textContent = saved === 'dark' ? 'Light Glass' : 'Dark Glass';
   }
 
+  const langToggleBtn = document.getElementById('langToggleBtn');
+  if (langToggleBtn && window.AppLang) {
+    window.AppLang.syncButton();
+    langToggleBtn.addEventListener('click', () => {
+      window.AppLang.toggle();
+      render();
+    });
+  }
+
   themeToggleBtn.addEventListener('click', () => {
     const cur = document.documentElement.getAttribute('data-theme');
     const next = cur === 'dark' ? 'light' : 'dark';
@@ -206,6 +215,9 @@
 
   function navigateTo(view, chapterId) {
     stopRapidTimer();
+    if (window.ImaginationNotes) window.ImaginationNotes.stopAnimations();
+    if (window.ArtVault) window.ArtVault.stopTimers();
+    if (window.Book3D) window.Book3D.stopAnimations();
     currentView = view;
     currentChapterId = chapterId || null;
     if (view === 'quiz') quizMode = 'menu';
@@ -219,6 +231,12 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  const qAv = document.getElementById('quickAvBtn');
+  if (qAv) qAv.addEventListener('click', () => { if (window.ArtVault) window.ArtVault.jumpToFirstIncomplete(); navigateTo('artvault'); });
+  const qEx = document.getElementById('quickExamBtn');
+  if (qEx) qEx.addEventListener('click', () => navigateTo('exam'));
+  const qIm = document.getElementById('quickImBtn');
+  if (qIm) qIm.addEventListener('click', () => navigateTo('imagination'));
   document.getElementById('quick3dBtn').addEventListener('click', () => navigateTo('gallery3d'));
   document.getElementById('quickPyqBtn').addEventListener('click', () => {
     pyqChapterFilter = 'all'; pyqMarksFilter = 'all';
@@ -430,16 +448,49 @@
     const bestRapid = safeGet(STORAGE_BEST_RAPID, '0');
 
     contentEl.innerHTML = `
-      <section class="hero">
-        <span class="brand-badge">Harsh Labs • 3D Glass • Phone, Tab &amp; Desktop</span>
-        <h2>CBSE Class 12 Painting (049) — 3D Glass Studio</h2>
-        <p>Browse all 29 original artworks in the swipeable 3D Virtual Museum, master Chapter-Wise CBSE Board PYQs (1M, 2M &amp; 6M), flip 3D Flashcards, and test yourself in the 3-Mode Quiz Arena.</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;">
-          <button class="btn btn-primary" id="hero3dBtn">Enter 3D Museum</button>
-          <button class="btn btn-pyq" id="heroPyqBtn">Chapter PYQs (${totalPyqs})</button>
+      <section class="av-launch-banner">
+        <span class="brand-badge">ARTVAULT – ONE DAY MASTER REVISION • CBSE Painting (049)</span>
+        <h2 class="av-launch-title">Revise the Entire Class 12 Painting Syllabus in One Guided Flow</h2>
+        <p class="av-launch-sub">Click one button to revise all 36 CBSE syllabus topics (all 29 artworks + 6 schools + Indian National Flag) at 10-min, 30-min, or 60-min speed with 3D scenes, Hinglish notes, active recall, and auto-repeating mistake lists.</p>
+        <div class="av-cta-row">
+          <button class="btn btn-revise-hero" id="heroReviseAllBtn">REVISE ENTIRE PAINTING SYLLABUS &rarr;</button>
+          <button class="btn btn-exam-hero" id="heroExamTomorrowBtn">EXAM TOMORROW</button>
+          <button class="btn" id="heroBook3dBtn">3D NCERT Book</button>
+          <button class="btn" id="heroHoloBtn">Holographic Museum</button>
+          <button class="btn" id="heroImBtn">3D Imagination Notes</button>
+          <button class="btn" id="hero3dBtn">3D Museum</button>
+          <button class="btn btn-pyq" id="heroPyqBtn">Board-Pattern Qs (${totalPyqs})</button>
           <button class="btn" id="heroQuizBtn">Quiz Arena</button>
           <button class="btn" id="heroFlashBtn">3D Flashcards</button>
         </div>
+        ${(() => {
+          const av = window.ArtVault ? window.ArtVault.getStats() : null;
+          if (!av) return '';
+          return `
+            <div class="av-metrics-grid">
+              <div class="av-metric-box">
+                <div class="av-metric-label">Syllabus Completion</div>
+                <div class="av-metric-val">${av.pct}%</div>
+                <div class="av-metric-sub">${av.completed} completed • ${av.remaining} remaining</div>
+              </div>
+              <div class="av-metric-box">
+                <div class="av-metric-label">Est. Time Remaining</div>
+                <div class="av-metric-val">~${av.estMin}m</div>
+                <div class="av-metric-sub">At ${av.speedMode}-min revision speed</div>
+              </div>
+              <div class="av-metric-box">
+                <div class="av-metric-label">Correct Quiz Answers</div>
+                <div class="av-metric-val">${av.correctQuiz}</div>
+                <div class="av-metric-sub">Out of ${av.totalQuiz} answered</div>
+              </div>
+              <div class="av-metric-box">
+                <div class="av-metric-label">Weak Topics / Mistakes</div>
+                <div class="av-metric-val" style="color:${av.weakCount + av.mistakesCount > 0 ? '#ef4444' : 'var(--ok)'};">${av.weakCount + av.mistakesCount}</div>
+                <div class="av-metric-sub">${av.weakCount} weak • ${av.mistakesCount} mistakes</div>
+              </div>
+            </div>
+          `;
+        })()}
       </section>
 
       <section class="stats-grid">
@@ -489,6 +540,11 @@
       </section>
     `;
 
+    document.getElementById('heroReviseAllBtn').addEventListener('click', () => { if (window.ArtVault) window.ArtVault.jumpToFirstIncomplete(); navigateTo('artvault'); });
+    document.getElementById('heroExamTomorrowBtn').addEventListener('click', () => navigateTo('exam'));
+    document.getElementById('heroBook3dBtn').addEventListener('click', () => navigateTo('book3d'));
+    document.getElementById('heroHoloBtn').addEventListener('click', () => navigateTo('holo'));
+    document.getElementById('heroImBtn').addEventListener('click', () => navigateTo('imagination'));
     document.getElementById('hero3dBtn').addEventListener('click', () => navigateTo('gallery3d'));
     document.getElementById('heroPyqBtn').addEventListener('click', () => { pyqChapterFilter = 'all'; pyqMarksFilter = 'all'; navigateTo('pyqs'); });
     document.getElementById('heroQuizBtn').addEventListener('click', () => navigateTo('quiz'));
@@ -1118,6 +1174,11 @@
 
   function render() {
     if (currentView === 'dashboard') return renderDashboard();
+    if (currentView === 'book3d') return window.Book3D.render(contentEl, { openLightbox, openArtwork, escapeHtml, navigateTo });
+    if (currentView === 'holo') return window.HoloMuseum.render(contentEl, { openLightbox, openArtwork, escapeHtml, navigateTo });
+    if (currentView === 'artvault') return window.ArtVault.renderArtVault(contentEl, { openLightbox, openArtwork, escapeHtml, navigateTo });
+    if (currentView === 'exam') return window.ArtVault.renderExamMode(contentEl, { openLightbox, openArtwork, escapeHtml, navigateTo });
+    if (currentView === 'imagination') return window.ImaginationNotes.render(contentEl, { openLightbox, openArtwork, escapeHtml });
     if (currentView === 'gallery3d') return render3DGallery();
     if (currentView === 'pyqs') return renderPyqs();
     if (currentView === 'flag') return renderFlag();

@@ -4,8 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#0b0d14" />
-  <title>CBSE Class 12 Painting (049) — 3D Glass Studio & PYQs | Harsh Labs</title>
+  <title>ARTVAULT – CBSE Class 12 Painting (049) One Day Master Revision | Harsh Labs</title>
   <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/imagination.css" />
+  <link rel="stylesheet" href="css/artvault.css" />
+  <link rel="stylesheet" href="css/book3d_holo.css" />
 </head>
 <body>
   <!-- 3D Ambient Glass Background Scene -->
@@ -35,6 +38,11 @@
         <div class="nav-section-title">3D Study Workspace</div>
         <div class="nav-list" id="mainNav">
           <button class="nav-btn active" data-view="dashboard"><span>3D Dashboard</span><span class="nav-pill">Home</span></button>
+          <button class="nav-btn" data-view="artvault"><span>ArtVault Master Revision</span><span class="nav-pill pill-3d">1-DAY</span></button>
+          <button class="nav-btn" data-view="exam"><span>EXAM TOMORROW</span><span class="nav-pill" style="background:#ef4444;color:#fff;border:none;font-weight:800;">FAST</span></button>
+          <button class="nav-btn" data-view="book3d"><span>3D NCERT Book</span><span class="nav-pill pill-3d">3D</span></button>
+          <button class="nav-btn" data-view="holo"><span>Holographic Museum</span><span class="nav-pill pill-pyq">HOLO</span></button>
+          <button class="nav-btn" data-view="imagination"><span>3D Imagination Notes</span><span class="nav-pill pill-3d">3D</span></button>
           <button class="nav-btn" data-view="gallery3d"><span>3D Museum Gallery</span><span class="nav-pill pill-3d">3D</span></button>
           <button class="nav-btn" data-view="pyqs"><span>Chapter-Wise PYQs</span><span class="nav-pill pill-pyq">Board</span></button>
           <button class="nav-btn" data-view="all"><span>All 29 Artworks</span><span class="nav-pill">29</span></button>
@@ -69,8 +77,12 @@
           <input type="search" id="searchInput" placeholder="Search artwork, artist, school, or PYQ..." autocomplete="off" />
         </div>
         <div class="topbar-actions">
-          <button class="btn btn-primary hide-xs" id="quick3dBtn">3D Museum</button>
+          <button class="btn btn-primary hide-xs" id="quickAvBtn">ArtVault 1-Day</button>
+          <button class="btn hide-xs" style="border-color:#ef4444;color:#fca5a5;" id="quickExamBtn">Exam Tomorrow</button>
+          <button class="btn hide-xs" id="quickImBtn">3D Notes</button>
+          <button class="btn hide-xs" id="quick3dBtn">3D Museum</button>
           <button class="btn btn-pyq hide-xs" id="quickPyqBtn">PYQs</button>
+          <button class="btn lang-toggle-btn" id="langToggleBtn">EN / Hinglish</button>
           <button class="btn" id="themeToggleBtn">Light Glass</button>
           <button class="btn hide-sm" id="printBtn">Print</button>
         </div>
@@ -88,9 +100,9 @@
   <!-- Floating 3D Glass Mobile Bottom Nav (Phone Only) -->
   <nav class="mobile-bottom-nav glass-panel" id="mobileBottomNav" aria-label="Quick Mobile Navigation">
     <button class="mb-btn active" data-mb-view="dashboard"><span>Home</span></button>
-    <button class="mb-btn" data-mb-view="gallery3d"><span>3D View</span></button>
-    <button class="mb-btn" data-mb-view="pyqs"><span>PYQs</span></button>
-    <button class="mb-btn" data-mb-view="flashcards"><span>Cards</span></button>
+    <button class="mb-btn" data-mb-view="imagination"><span>3D Notes</span></button>
+    <button class="mb-btn" data-mb-view="artvault"><span>ArtVault</span></button>
+    <button class="mb-btn" data-mb-view="exam"><span>Exam</span></button>
     <button class="mb-btn" data-mb-view="quiz"><span>Quiz</span></button>
   </nav>
 
@@ -113,6 +125,11 @@
   </div>
 
   <script src="js/data.js"></script>
+  <script src="js/imagination_data.js"></script>
+  <script src="js/imagination.js"></script>
+  <script src="js/artvault_data.js"></script>
+  <script src="js/artvault.js"></script>
+  <script src="js/book3d_holo.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

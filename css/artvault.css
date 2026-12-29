@@ -1,0 +1,373 @@
+/* =====================================================================
+   ARTVAULT – ONE DAY MASTER REVISION & EXAM TOMORROW (Harsh Labs v7)
+   ===================================================================== */
+
+/* Prominent Homepage One-Click Launch Bar */
+.av-launch-banner {
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255, 138, 91, 0.28), transparent 52%),
+    radial-gradient(circle at 88% 80%, rgba(239, 68, 68, 0.22), transparent 54%),
+    var(--glass-bg-strong);
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+  border: 1.5px solid var(--accent);
+  border-radius: 22px;
+  padding: 24px 26px;
+  box-shadow: 0 22px 52px rgba(0, 0, 0, 0.45), 0 0 32px rgba(255, 138, 91, 0.16);
+  margin-bottom: 22px;
+}
+.av-launch-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.av-launch-title {
+  font-family: var(--font-serif);
+  font-size: clamp(22px, 3vw, 31px);
+  line-height: 1.2;
+  margin: 6px 0;
+}
+.av-launch-sub {
+  color: var(--ink-muted);
+  font-size: 14px;
+  max-width: 720px;
+}
+.av-cta-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+.btn-revise-hero {
+  background: linear-gradient(135deg, #ff7b47, #f7c873);
+  color: #14100d;
+  border: none;
+  padding: 13px 22px;
+  font-size: 14.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(255, 123, 71, 0.36);
+}
+.btn-revise-hero:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(255, 123, 71, 0.48);
+}
+.btn-exam-hero {
+  background: linear-gradient(135deg, #ef4444, #f97316);
+  color: #fff;
+  border: none;
+  padding: 13px 22px;
+  font-size: 14.5px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  border-radius: 14px;
+  box-shadow: 0 12px 28px rgba(239, 68, 68, 0.34);
+}
+.btn-exam-hero:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(239, 68, 68, 0.46);
+}
+
+/* Visual Dashboard Metrics inside ArtVault & Home */
+.av-metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.av-metric-box {
+  background: var(--glass-soft);
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+.av-metric-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-muted);
+  font-weight: 700;
+}
+.av-metric-val {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--accent);
+  margin-top: 2px;
+}
+.av-metric-sub {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+}
+
+/* Speed Selector Cards (10m / 30m / 60m) */
+.av-speed-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(245px, 1fr));
+  gap: 14px;
+  margin: 18px 0 22px;
+}
+.av-speed-card {
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+  border: 1.5px solid var(--glass-border);
+  border-radius: 18px;
+  padding: 18px;
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.av-speed-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.av-speed-card.active {
+  border-color: var(--accent);
+  background: linear-gradient(155deg, var(--glass-bg-strong), var(--accent-soft));
+  box-shadow: 0 14px 32px rgba(255, 138, 91, 0.2);
+}
+.av-speed-card h3 {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 6px 0;
+}
+.av-speed-card p { font-size: 13px; color: var(--ink-muted); }
+
+/* ArtVault Sub-Tabs */
+.av-tab-strip {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+.av-tab-btn {
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+}
+.av-tab-btn.active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  color: #141210;
+  border-color: transparent;
+}
+
+/* Guided 3D Revision Player */
+.av-player-shell {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.av-syllabus-rail {
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+  border: 1px solid var(--glass-border);
+  border-radius: 18px;
+  padding: 14px;
+  max-height: 76vh;
+  overflow-y: auto;
+  position: sticky;
+  top: 74px;
+}
+.av-rail-unit {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin: 12px 4px 6px;
+}
+.av-rail-unit:first-child { margin-top: 2px; }
+.av-rail-item {
+  width: 100%;
+  text-align: left;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  padding: 7px 9px;
+  border-radius: 10px;
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+.av-rail-item:hover { background: var(--glass-soft); }
+.av-rail-item.active {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+.av-rail-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--glass-border);
+}
+.av-rail-dot.done { background: var(--ok); }
+.av-rail-dot.weak { background: #ef4444; }
+
+/* Main Revision Stage */
+.av-stage-main {
+  background: var(--glass-bg);
+  backdrop-filter: var(--blur);
+  -webkit-backdrop-filter: var(--blur);
+  border: 1px solid var(--glass-border);
+  border-radius: 22px;
+  padding: 22px 24px;
+  box-shadow: var(--shadow-3d);
+}
+.av-stage-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--glass-border);
+}
+.av-3d-showcase {
+  display: grid;
+  grid-template-columns: minmax(220px, 300px) 1fr;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+.av-3d-frame {
+  perspective: 1000px;
+  background: radial-gradient(circle at 50% 25%, rgba(255, 138, 91, 0.2), #0a0c12 72%);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 14px;
+  height: 270px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: zoom-in;
+  overflow: hidden;
+}
+.av-3d-frame img {
+  max-height: 238px;
+  object-fit: contain;
+  border-radius: 8px;
+  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.65));
+  transition: transform 0.35s ease;
+}
+.av-3d-frame:hover img {
+  transform: rotateY(-10deg) rotateX(4deg) scale(1.04);
+}
+
+/* 5-Step Smart Recall Box */
+.av-recall-box {
+  margin-top: 16px;
+  background: linear-gradient(145deg, rgba(56, 189, 248, 0.12), rgba(129, 140, 248, 0.1));
+  border: 1.5px solid var(--pyq-accent);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+.av-recall-input {
+  width: 100%;
+  min-height: 64px;
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid var(--glass-border);
+  background: var(--glass-bg-strong);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 14px;
+  resize: vertical;
+}
+.av-recall-answer {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--ok-soft);
+  border: 1px solid var(--ok);
+  font-size: 14px;
+}
+
+/* Smart Memory Games (Matching & ID) */
+.av-match-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 14px;
+}
+.av-match-col {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.av-match-btn {
+  min-height: 48px;
+  padding: 10px 13px;
+  border-radius: 12px;
+  border: 1.5px solid var(--glass-border);
+  background: var(--glass-soft);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 700;
+  text-align: left;
+  transition: all 0.15s ease;
+}
+.av-match-btn.selected {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.av-match-btn.matched {
+  border-color: var(--ok);
+  background: var(--ok-soft);
+  color: var(--ok);
+  opacity: 0.72;
+}
+.av-match-btn.wrong {
+  border-color: #ef4444;
+  background: rgba(239, 68, 68, 0.22);
+}
+
+/* Exam Tomorrow Mode */
+.exam-banner {
+  background: linear-gradient(135deg, rgba(239, 68, 68, 0.22), rgba(249, 115, 22, 0.18)), var(--glass-bg-strong);
+  border: 1.5px solid #ef4444;
+  border-radius: 22px;
+  padding: 22px 24px;
+  margin-bottom: 18px;
+  box-shadow: var(--shadow-3d);
+}
+.exam-qa-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+  padding: 16px 18px;
+  margin-bottom: 12px;
+}
+.exam-hinglish-chip {
+  margin-top: 10px;
+  padding: 10px 13px;
+  border-radius: 11px;
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  font-size: 13.5px;
+}
+
+@media (max-width: 1020px) {
+  .av-player-shell { grid-template-columns: 1fr; }
+  .av-syllabus-rail { position: static; max-height: 210px; }
+  .av-3d-showcase { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .av-stage-main { padding: 16px 14px; }
+  .av-match-grid { grid-template-columns: 1fr; }
+  .btn-revise-hero, .btn-exam-hero { width: 100%; text-align: center; }
+}
