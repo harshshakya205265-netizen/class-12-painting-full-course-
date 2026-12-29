@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0d14" />
+  <title>ARTVAULT – CBSE Class 12 Painting (049) One Day Master Revision | Harsh Labs</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/imagination.css" />
+  <link rel="stylesheet" href="css/artvault.css" />
+    <link rel="stylesheet" href="css/book3d_holo.css" />
+
+  <!-- =====================================================================
+       WEBSITE VISIT ANALYTICS (Harsh Labs)
+       OPTION A — Google Analytics 4 (Recommended for detailed dashboard):
+       Uncomment the 8 lines below and replace G-XXXXXXXXXX with your GA4 ID.
+       ===================================================================== -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <!-- =====================================================================
+       OPTION B — GoatCounter (Simple & lightweight dashboard):
+       Uncomment the line below and replace YOUR_CODE with your GoatCounter code.
+       ===================================================================== -->
+  <!--
+  <script data-goatcounter="https://YOUR_CODE.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  -->
+</head>
+<body>
+  <!-- 3D Ambient Glass Background Scene -->
+  <div class="bg-3d-scene" aria-hidden="true">
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+    <div class="bg-grid-floor"></div>
+    <canvas id="ambient3dCanvas"></canvas>
+  </div>
+
+  <!-- Mobile / Tablet Sidebar Backdrop -->
+  <div class="sidebar-backdrop" id="sidebarBackdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar glass-panel" id="sidebar" aria-label="Main Navigation">
+      <div class="brand">
+        <div class="brand-top-row">
+          <span class="brand-badge">CBSE 049 • 3D Glass</span>
+          <button class="sidebar-close-btn" id="closeSidebarBtn" aria-label="Close menu">&times;</button>
+        </div>
+        <h1>Indian Art 3D Studio</h1>
+        <p>29 Artworks • Indian Flag • Board-Style Qs</p>
+      </div>
+
+      <div>
+        <div class="nav-section-title">3D Study Workspace</div>
+        <div class="nav-list" id="mainNav">
+          <button class="nav-btn active" data-view="dashboard"><span>3D Dashboard</span><span class="nav-pill">Home</span></button>
+          <button class="nav-btn" data-view="artvault"><span>ArtVault Master Revision</span><span class="nav-pill pill-3d">1-DAY</span></button>
+          <button class="nav-btn" data-view="exam"><span>EXAM TOMORROW</span><span class="nav-pill" style="background:#ef4444;color:#fff;border:none;font-weight:800;">FAST</span></button>
+          <button class="nav-btn" data-view="book3d"><span>3D NCERT Book</span><span class="nav-pill pill-3d">3D</span></button>
+          <button class="nav-btn" data-view="holo"><span>Holographic Museum</span><span class="nav-pill pill-pyq">HOLO</span></button>
+          <button class="nav-btn" data-view="imagination"><span>3D Imagination Notes</span><span class="nav-pill pill-3d">3D</span></button>
+          <button class="nav-btn" data-view="gallery3d"><span>3D Museum Gallery</span><span class="nav-pill pill-3d">3D</span></button>
+          <button class="nav-btn" data-view="pyqs"><span>Board-Style Practice Qs</span><span class="nav-pill pill-pyq">CBSE</span></button>
+          <button class="nav-btn" data-view="all"><span>All 29 Artworks</span><span class="nav-pill">29</span></button>
+          <button class="nav-btn" data-view="flag"><span>Indian National Flag</span><span class="nav-pill">Theory</span></button>
+          <button class="nav-btn" data-view="revision"><span>Quick Revision Mode</span><span class="nav-pill">Exam</span></button>
+          <button class="nav-btn" data-view="flashcards"><span>3D Flip Flashcards</span><span class="nav-pill pill-3d">3D</span></button>
+          <button class="nav-btn" data-view="quiz"><span>Quiz Arena (3 Modes)</span><span class="nav-pill">45+ Qs</span></button>
+        </div>
+      </div>
+
+      <div>
+        <div class="nav-section-title">Chapters (1 to 8)</div>
+        <div class="nav-list" id="chapterNav"></div>
+      </div>
+
+      <div class="sidebar-progress glass-inset">
+        <div class="sidebar-progress-top">
+          <span>Learned Progress</span>
+          <span id="sidebarProgressText">0 / 29</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="sidebarProgressBar" style="width: 0%;"></div>
+        </div>
+        <div class="sidebar-credit">Made by <strong>Harsh Labs</strong></div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar glass-panel">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">&#9776; Menu</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="Search artwork, artist, school, or question..." autocomplete="off" />
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-primary hide-xs" id="quickAvBtn">ArtVault 1-Day</button>
+          <button class="btn hide-xs" style="border-color:#ef4444;color:#fca5a5;" id="quickExamBtn">Exam Tomorrow</button>
+          <button class="btn hide-xs" id="quickImBtn">3D Notes</button>
+          <button class="btn hide-xs" id="quick3dBtn">3D Museum</button>
+          <button class="btn btn-pyq hide-xs" id="quickPyqBtn">Practice Qs</button>
+          <button class="btn lang-toggle-btn" id="langToggleBtn">EN / Hinglish</button>
+          <button class="btn" id="themeToggleBtn">Light Glass</button>
+          <button class="btn hide-sm" id="printBtn">Print</button>
+        </div>
+      </header>
+
+      <main class="content" id="appContent"></main>
+
+      <footer class="site-footer glass-panel">
+        <div class="footer-brand">Made by <strong>Harsh Labs</strong></div>
+        <div class="footer-visitors" style="display:inline-flex;align-items:center;gap:8px;">
+          <img
+            src="https://hits.sh/harshshakya205265-netizen.github.io/class-12-painting-full-course-.svg?style=flat-square&label=Visits&color=ff8a5b&labelColor=181c2c"
+            alt="Live Website Visits"
+            style="height:22px;border-radius:6px;"
+            onerror="this.parentElement.style.display='none'"
+          />
+        </div>
+        <div class="footer-note">If you notice anything wrong, please contact the Admin.</div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Floating 3D Glass Mobile Bottom Nav (Phone Only) -->
+  <nav class="mobile-bottom-nav glass-panel" id="mobileBottomNav" aria-label="Quick Mobile Navigation">
+    <button class="mb-btn active" data-mb-view="dashboard"><span>Home</span></button>
+    <button class="mb-btn" data-mb-view="imagination"><span>3D Notes</span></button>
+    <button class="mb-btn" data-mb-view="artvault"><span>ArtVault</span></button>
+    <button class="mb-btn" data-mb-view="exam"><span>Exam</span></button>
+    <button class="mb-btn" data-mb-view="quiz"><span>Quiz</span></button>
+  </nav>
+
+  <!-- Full-screen 3D Glass Lightbox Viewer -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork Full-Screen Viewer">
+    <div class="lightbox-bar glass-panel">
+      <div id="lightboxCaption" class="lightbox-caption"></div>
+      <div class="lightbox-controls">
+        <button class="btn" id="zoomOutBtn" aria-label="Zoom out">-</button>
+        <button class="btn" id="zoomResetBtn">100%</button>
+        <button class="btn" id="zoomInBtn" aria-label="Zoom in">+</button>
+        <button class="btn btn-primary" id="closeLightboxBtn">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lightboxStage">
+      <div class="lightbox-inner" id="lightboxInner">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/imagination_data.js"></script>
+  <script src="js/imagination.js"></script>
+  <script src="js/artvault_data.js"></script>
+  <script src="js/artvault.js"></script>
+  <script src="js/book3d_holo.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
